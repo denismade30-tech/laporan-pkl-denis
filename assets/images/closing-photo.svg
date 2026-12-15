@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 600" fill="none">
+  <rect width="960" height="600" fill="#e6e9f8"/>
+  <rect x="90" y="70" width="780" height="460" rx="20" fill="#ffffff" stroke="#858BDD" stroke-width="5"/>
+  <rect x="260" y="130" width="440" height="270" rx="12" fill="#EFEFEF" stroke="#343EC7" stroke-width="4"/>
+  <text x="480" y="195" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#343EC7">SERTIFIKAT PKL</text>
+  <path d="M330 245H630M360 285H600M390 325H570" stroke="#0A2540" stroke-width="6" stroke-linecap="round" opacity="0.6"/>
+  <circle cx="480" cy="365" r="24" fill="#5D65D2"/>
+  <text x="480" y="465" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#0A2540">Foto Penyerahan Sertifikat / Dokumentasi Penutup</text>
+  <text x="480" y="498" text-anchor="middle" font-family="monospace" font-size="16" fill="#343EC7">Ganti dengan foto dokumentasi akhir PKL Anda</text>
+</svg>

@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#e2e8f0"/>
+  <rect x="70" y="90" width="660" height="420" rx="18" fill="#ffffff" stroke="#343EC7" stroke-width="4"/>
+  <circle cx="240" cy="240" r="52" fill="#5D65D2"/>
+  <circle cx="400" cy="220" r="56" fill="#343EC7"/>
+  <circle cx="560" cy="240" r="52" fill="#858BDD"/>
+  <rect x="160" y="315" width="480" height="60" rx="14" fill="#0A2540"/>
+  <text x="400" y="445" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#0A2540">Daily Standup &amp; Diskusi Tim</text>
+  <text x="400" y="480" text-anchor="middle" font-family="monospace" font-size="16" fill="#343EC7">Foto 2 — Kolaborasi bersama Mentor &amp; Tim</text>
+</svg>

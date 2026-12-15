@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#27272a"/>
+  <rect x="70" y="60" width="380" height="420" rx="16" fill="#ffffff"/>
+  <rect x="510" y="60" width="380" height="420" rx="16" fill="#ffffff"/>
+  <rect x="105" y="100" width="310" height="150" rx="10" fill="#343EC7"/>
+  <rect x="545" y="100" width="310" height="150" rx="10" fill="#F12A2A" opacity="0.9"/>
+  <rect x="105" y="280" width="310" height="160" rx="10" fill="#EFEFEF"/>
+  <rect x="545" y="280" width="310" height="160" rx="10" fill="#EFEFEF"/>
+  <text x="260" y="182" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff">Wireframe &amp; Flow</text>
+  <text x="700" y="182" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff">Prototype Screen</text>
+</svg>

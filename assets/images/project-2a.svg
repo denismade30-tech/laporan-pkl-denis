@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#18181b"/>
+  <rect x="48" y="42" width="864" height="456" rx="14" fill="#27272a"/>
+  <rect x="78" y="88" width="200" height="370" rx="8" fill="#3f3f46"/>
+  <rect x="308" y="88" width="380" height="370" rx="12" fill="#f4f4f5"/>
+  <rect x="718" y="88" width="164" height="370" rx="8" fill="#3f3f46"/>
+  <rect x="338" y="128" width="320" height="120" rx="8" fill="#F12A2A" opacity="0.85"/>
+  <rect x="338" y="272" width="150" height="140" rx="8" fill="#5D65D2"/>
+  <rect x="508" y="272" width="150" height="140" rx="8" fill="#0A2540"/>
+  <text x="498" y="196" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#ffffff">Figma UI Design A</text>
+</svg>

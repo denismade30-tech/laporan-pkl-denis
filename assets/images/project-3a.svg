@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0f172a"/>
+  <rect x="60" y="50" width="840" height="440" rx="14" fill="#1e293b"/>
+  <rect x="100" y="100" width="760" height="340" rx="10" fill="#0A2540"/>
+  <text x="140" y="165" font-family="monospace" font-size="22" fill="#858BDD">GET /api/v1/laporan-pkl  200 OK</text>
+  <text x="140" y="215" font-family="monospace" font-size="20" fill="#e2e8f0">{</text>
+  <text x="170" y="255" font-family="monospace" font-size="20" fill="#38bdf8">"status": "success",</text>
+  <text x="170" y="295" font-family="monospace" font-size="20" fill="#4ade80">"module": "Dashboard &amp; REST API Integration"</text>
+  <text x="140" y="335" font-family="monospace" font-size="20" fill="#e2e8f0">}</text>
+</svg>

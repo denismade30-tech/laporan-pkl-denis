@@ -1,0 +1,10 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#EFEFEF"/>
+  <rect x="80" y="55" width="800" height="430" rx="16" fill="#ffffff" stroke="#858BDD" stroke-width="4"/>
+  <rect x="120" y="95" width="720" height="75" rx="8" fill="#0A2540"/>
+  <text x="480" y="142" text-anchor="middle" font-family="monospace" font-size="26" font-weight="700" fill="#ffffff">Project 3 — Implementasi &amp; Testing</text>
+  <rect x="120" y="205" width="340" height="230" rx="10" fill="#5D65D2"/>
+  <rect x="500" y="205" width="340" height="230" rx="10" fill="#343EC7"/>
+  <text x="290" y="328" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff">Frontend View</text>
+  <text x="670" y="328" text-anchor="middle" font-family="monospace" font-size="22" font-weight="700" fill="#ffffff">Responsive Mobile</text>
+</svg>

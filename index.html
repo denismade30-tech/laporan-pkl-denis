@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Presentasi Laporan Praktik Kerja Lapangan</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@300;400;500;600;700&display=swap"
+    rel="stylesheet"
+  />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div id="app" class="app-shell">
+    <!-- Top Header Navigation -->
+    <header class="top-nav">
+      <div class="container top-nav-inner">
+        <button id="btn-back" class="back-btn" type="button" aria-label="Kembali ke halaman sebelumnya">
+          <svg class="icon-chevron" viewBox="0 0 256 512" aria-hidden="true">
+            <path fill="currentColor" d="M9.4 278.6c-12.5-12.5-12.5-32.8 0-45.3l128-128c9.2-9.2 22.9-11.9 34.9-6.9s19.8 16.6 19.8 29.6l0 256c0 12.9-7.8 24.6-19.8 29.6s-25.7 2.2-34.9-6.9l-128-128z" />
+          </svg>
+          <span>Kembali</span>
+        </button>
+
+        <div class="top-nav-right">
+          <button id="btn-toc" class="toc-toggle" type="button" title="Daftar Slide (Tekan M)">
+            Daftar Slide
+          </button>
+          <span id="header-presenter" class="presenter-name"></span>
+        </div>
+      </div>
+    </header>
+
+    <!-- Slide Drawer / Quick Jump Menu -->
+    <div id="toc-backdrop" class="toc-backdrop hidden" aria-hidden="true"></div>
+    <aside id="toc-drawer" class="toc-drawer hidden" aria-label="Navigasi Cepat Slide">
+      <div class="toc-header">
+        <span class="toc-title">Daftar Slide</span>
+        <button id="btn-toc-close" class="toc-close" type="button" aria-label="Tutup">&times;</button>
+      </div>
+      <nav id="toc-list" class="toc-list"></nav>
+      <div class="toc-hint">
+        Tips: Gunakan tombol panah keyboard (&larr; / &rarr;) untuk berpindah slide.
+      </div>
+    </aside>
+
+    <!-- Main Slide Content -->
+    <main id="main-content" class="container main-content"></main>
+
+    <!-- Bottom Footer Navigation -->
+    <footer class="bottom-nav">
+      <div class="container bottom-nav-inner">
+        <!-- Row 1: Section Navigation -->
+        <div class="nav-row nav-row-section">
+          <a id="link-prev-section" class="nav-section-link" href="#/">
+            <svg class="icon-chevron-sm" viewBox="0 0 320 512" aria-hidden="true">
+              <path fill="currentColor" d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/>
+            </svg>
+            <span id="label-prev-section">Section Sebelumnya</span>
+          </a>
+
+          <span id="slide-indicator" class="slide-indicator"></span>
+
+          <a id="link-next-section" class="nav-section-link" href="#/chapter-1">
+            <span id="label-next-section">Section Selanjutnya</span>
+            <svg class="icon-chevron-sm" viewBox="0 0 320 512" aria-hidden="true">
+              <path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/>
+            </svg>
+          </a>
+        </div>
+
+        <!-- Row 2: Chapter Navigation -->
+        <div class="nav-row nav-row-chapter">
+          <a id="link-prev-chapter" class="nav-chapter-btn" href="#/">
+            <svg class="icon-chevron-sm" viewBox="0 0 320 512" aria-hidden="true">
+              <path fill="currentColor" d="M41.4 233.4c-12.5 12.5-12.5 32.8 0 45.3l160 160c12.5 12.5 32.8 12.5 45.3 0s12.5-32.8 0-45.3L109.3 256 246.6 118.6c12.5-12.5 12.5-32.8 0-45.3s-32.8-12.5-45.3 0l-160 160z"/>
+            </svg>
+            <span>Chapter Sebelumnya</span>
+          </a>
+
+          <a id="link-next-chapter" class="nav-chapter-btn" href="#/chapter-1">
+            <span>Chapter Selanjutnya</span>
+            <svg class="icon-chevron-sm" viewBox="0 0 320 512" aria-hidden="true">
+              <path fill="currentColor" d="M278.6 233.4c12.5 12.5 12.5 32.8 0 45.3l-160 160c-12.5 12.5-32.8 12.5-45.3 0s-12.5-32.8 0-45.3L210.7 256 73.4 118.6c-12.5-12.5-12.5-32.8 0-45.3s32.8-12.5 45.3 0l160 160z"/>
+            </svg>
+          </a>
+        </div>
+      </div>
+    </footer>
+  </div>
+
+  <!-- Lightbox Modal for Images -->
+  <div id="lightbox" class="lightbox hidden" role="dialog" aria-modal="true" aria-label="Pratinjau Gambar">
+    <button id="lightbox-close" class="lightbox-close" type="button" aria-label="Tutup pratinjau">&times;</button>
+    <img id="lightbox-img" class="lightbox-img" src="" alt="" />
+  </div>
+
+  <script defer src="js/data.js"></script>
+  <script defer src="js/app.js"></script>
+</body>
+</html>

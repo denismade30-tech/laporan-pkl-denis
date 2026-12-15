@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0f172a"/>
+  <rect x="40" y="36" width="880" height="468" rx="14" fill="#1e293b" stroke="#334155" stroke-width="2"/>
+  <circle cx="72" cy="64" r="8" fill="#ef4444"/>
+  <circle cx="98" cy="64" r="8" fill="#f59e0b"/>
+  <circle cx="124" cy="64" r="8" fill="#22c55e"/>
+  <rect x="70" y="104" width="220" height="360" rx="10" fill="#0A2540"/>
+  <rect x="315" y="104" width="575" height="160" rx="10" fill="#343EC7"/>
+  <rect x="315" y="284" width="275" height="180" rx="10" fill="#5D65D2" opacity="0.85"/>
+  <rect x="615" y="284" width="275" height="180" rx="10" fill="#858BDD" opacity="0.85"/>
+  <text x="602" y="192" text-anchor="middle" font-family="monospace" font-size="28" font-weight="700" fill="#ffffff">Project 1 — Screenshot A</text>
+</svg>

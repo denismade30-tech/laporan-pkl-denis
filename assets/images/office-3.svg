@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 600" fill="none">
+  <rect width="800" height="600" fill="#ebe9fa"/>
+  <rect x="70" y="90" width="660" height="420" rx="18" fill="#ffffff" stroke="#5D65D2" stroke-width="4"/>
+  <rect x="150" y="150" width="500" height="220" rx="12" fill="#f8fafc" stroke="#0A2540" stroke-width="4"/>
+  <path d="M200 210H420M200 250H560M200 290H480" stroke="#343EC7" stroke-width="10" stroke-linecap="round"/>
+  <circle cx="570" cy="210" r="24" fill="#858BDD"/>
+  <text x="400" y="445" text-anchor="middle" font-family="monospace" font-size="24" font-weight="700" fill="#0A2540">Ruang Meeting &amp; Presentasi</text>
+  <text x="400" y="480" text-anchor="middle" font-family="monospace" font-size="16" fill="#343EC7">Foto 3 — Review Sprint &amp; Evaluasi</text>
+</svg>

@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 540" fill="none">
+  <rect width="960" height="540" fill="#0A2540"/>
+  <rect x="60" y="50" width="840" height="440" rx="12" fill="#111827" stroke="#374151" stroke-width="3"/>
+  <circle cx="96" cy="84" r="8" fill="#ef4444"/>
+  <circle cx="122" cy="84" r="8" fill="#eab308"/>
+  <circle cx="148" cy="84" r="8" fill="#22c55e"/>
+  <text x="100" y="155" font-family="monospace" font-size="22" fill="#9ca3af">$ git clone https://github.com/tim-pkl/project-web.git</text>
+  <text x="100" y="205" font-family="monospace" font-size="22" fill="#858BDD">$ cd project-web &amp;&amp; npm install</text>
+  <text x="100" y="255" font-family="monospace" font-size="22" fill="#4ade80">added 412 packages in 8s</text>
+  <text x="100" y="315" font-family="monospace" font-size="22" fill="#ffffff">$ npm run dev</text>
+  <text x="100" y="365" font-family="monospace" font-size="22" fill="#38bdf8">Ready on http://localhost:3000</text>
+</svg>
